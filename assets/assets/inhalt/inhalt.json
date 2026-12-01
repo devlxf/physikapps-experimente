@@ -1,0 +1,95 @@
+{
+ "versuche": [
+  {
+   "titel": "Elektrostatik",
+   "eintraege": [
+    {
+     "titel": "Elektrostatik-Kasten",
+     "bilder": [
+      "assets/inhalt/versuche/01_Elektrostatik/01_Elektrostatik-Kasten/IMG_20261008_141559.webp"
+     ],
+     "dokumente": [],
+     "vorschau": "assets/inhalt/versuche/01_Elektrostatik/01_Elektrostatik-Kasten/vorschau.webp"
+    },
+    {
+     "titel": "Wimshurst-Maschine",
+     "bilder": [
+      "assets/inhalt/versuche/01_Elektrostatik/02_Wimshurst-Maschine/DSC_0106.webp",
+      "assets/inhalt/versuche/01_Elektrostatik/02_Wimshurst-Maschine/IMG_20261008_140717.webp"
+     ],
+     "dokumente": [],
+     "vorschau": "assets/inhalt/versuche/01_Elektrostatik/02_Wimshurst-Maschine/vorschau.webp"
+    },
+    {
+     "titel": "Influenz",
+     "bilder": [
+      "assets/inhalt/versuche/01_Elektrostatik/03_Influenz/IMG_20261019_161516.webp"
+     ],
+     "dokumente": [],
+     "vorschau": "assets/inhalt/versuche/01_Elektrostatik/03_Influenz/vorschau.webp"
+    },
+    {
+     "titel": "Ladungsmessung",
+     "bilder": [
+      "assets/inhalt/versuche/01_Elektrostatik/04_Ladungsmessung/IMG_20261020_072423.webp",
+      "assets/inhalt/versuche/01_Elektrostatik/04_Ladungsmessung/IMG_20261125_161916.webp"
+     ],
+     "dokumente": [
+      {
+       "titel": "Theorieblatt zur Ladungsmessung",
+       "pfad": "assets/inhalt/versuche/01_Elektrostatik/04_Ladungsmessung/01_Theorieblatt-zur-Ladungsmessung.pdf",
+       "art": "pdf"
+      }
+     ],
+     "vorschau": "assets/inhalt/versuche/01_Elektrostatik/04_Ladungsmessung/vorschau.webp"
+    },
+    {
+     "titel": "Potenzialsonde",
+     "bilder": [
+      "assets/inhalt/versuche/01_Elektrostatik/05_Potenzialsonde/20191203_134711.webp"
+     ],
+     "dokumente": [],
+     "vorschau": "assets/inhalt/versuche/01_Elektrostatik/05_Potenzialsonde/vorschau.webp"
+    },
+    {
+     "titel": "Coulomb-Kraft",
+     "bilder": [
+      "assets/inhalt/versuche/01_Elektrostatik/06_Coulomb-Kraft/IMG_20261125_163507.webp",
+      "assets/inhalt/versuche/01_Elektrostatik/06_Coulomb-Kraft/IMG_20261125_163512.webp"
+     ],
+     "dokumente": [
+      {
+       "titel": "Messung",
+       "pfad": "assets/inhalt/versuche/01_Elektrostatik/06_Coulomb-Kraft/03_Messung.pdf",
+       "art": "pdf"
+      },
+      {
+       "titel": "Versuchsanleitung",
+       "pfad": "assets/inhalt/versuche/01_Elektrostatik/06_Coulomb-Kraft/Versuchsanleitung.pdf",
+       "art": "pdf"
+      }
+     ],
+     "vorschau": "assets/inhalt/versuche/01_Elektrostatik/06_Coulomb-Kraft/vorschau.webp"
+    }
+   ]
+  }
+ ],
+ "geraete": [
+  {
+   "titel": "Elektrostatik",
+   "eintraege": [
+    {
+     "titel": "Elektrofeldmeter",
+     "bilder": [],
+     "dokumente": [
+      {
+       "titel": "524080d",
+       "pfad": "assets/inhalt/geraete/01_Elektrostatik/01_Elektrofeldmeter/524080d.pdf",
+       "art": "pdf"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
