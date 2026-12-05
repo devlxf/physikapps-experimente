@@ -5,7 +5,7 @@ Für die Stärke des Magnetfeldes ist die länge des gesamten Jochs von Bedeutun
 
 Eisen hat eine relative Permeabilität von 2200, aber das Eisen ist bei 1,9 T gesättigt (theoretisch 35 T).
 
-Bei 10 A ist die erwartete Spannung 36 muT.
+Bei 10 A ist die erwartete Spannung 36 µV.
 
 Das Silberplättchen sitzt auf einem Trägermaterial (meist Keramik oder Epoxidharz).
 

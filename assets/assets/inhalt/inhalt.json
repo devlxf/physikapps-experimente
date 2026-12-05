@@ -145,8 +145,14 @@
     },
     {
      "titel": "Bestimmung von Epsilon-0",
-     "bilder": [],
-     "dokumente": []
+     "bilder": [
+      "assets/inhalt/versuche/064_Kondensatoren/03_Bestimmung-von-Epsilon-0/IMG_20261124_131027.webp",
+      "assets/inhalt/versuche/064_Kondensatoren/03_Bestimmung-von-Epsilon-0/IMG_20261124_131029.webp",
+      "assets/inhalt/versuche/064_Kondensatoren/03_Bestimmung-von-Epsilon-0/IMG_20261124_131032.webp",
+      "assets/inhalt/versuche/064_Kondensatoren/03_Bestimmung-von-Epsilon-0/IMG_20261124_131040.webp"
+     ],
+     "dokumente": [],
+     "vorschau": "assets/inhalt/versuche/064_Kondensatoren/03_Bestimmung-von-Epsilon-0/vorschau.webp"
     },
     {
      "titel": "Kondensatortypen",
@@ -158,8 +164,13 @@
     },
     {
      "titel": "Ladevorgang im Kondensator",
-     "bilder": [],
-     "dokumente": []
+     "bilder": [
+      "assets/inhalt/versuche/064_Kondensatoren/05_Ladevorgang-im-Kondensator/DSC_0652.webp",
+      "assets/inhalt/versuche/064_Kondensatoren/05_Ladevorgang-im-Kondensator/IMG_20251210_091229.webp",
+      "assets/inhalt/versuche/064_Kondensatoren/05_Ladevorgang-im-Kondensator/IMG_20251211_165141.webp"
+     ],
+     "dokumente": [],
+     "vorschau": "assets/inhalt/versuche/064_Kondensatoren/05_Ladevorgang-im-Kondensator/vorschau.webp"
     }
    ]
   },
