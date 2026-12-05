@@ -1,0 +1,2 @@
+Bei diesem Aufbau muss die Heizwendel mit 6V GLEICHSPANNUNG betrieben werden,
+nicht Wechselspannung!

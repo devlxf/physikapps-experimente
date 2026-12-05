@@ -1,75 +1,512 @@
 {
  "versuche": [
   {
+   "titel": "Elektrotechnik",
+   "eintraege": [
+    {
+     "titel": "Elektronikkoffer",
+     "bilder": [
+      "assets/inhalt/versuche/061_Elektrotechnik/01_Elektronikkoffer/DSC_0661.webp",
+      "assets/inhalt/versuche/061_Elektrotechnik/01_Elektronikkoffer/DSC_0668.webp"
+     ],
+     "dokumente": [],
+     "vorschau": "assets/inhalt/versuche/061_Elektrotechnik/01_Elektronikkoffer/vorschau.webp"
+    }
+   ]
+  },
+  {
    "titel": "Elektrostatik",
    "eintraege": [
     {
      "titel": "Elektrostatik-Kasten",
      "bilder": [
-      "assets/inhalt/versuche/01_Elektrostatik/01_Elektrostatik-Kasten/IMG_20261008_141559.webp"
+      "assets/inhalt/versuche/063_Elektrostatik/01_Elektrostatik-Kasten/IMG_20261008_141559.webp"
      ],
      "dokumente": [],
-     "vorschau": "assets/inhalt/versuche/01_Elektrostatik/01_Elektrostatik-Kasten/vorschau.webp"
+     "vorschau": "assets/inhalt/versuche/063_Elektrostatik/01_Elektrostatik-Kasten/vorschau.webp"
     },
     {
      "titel": "Wimshurst-Maschine",
      "bilder": [
-      "assets/inhalt/versuche/01_Elektrostatik/02_Wimshurst-Maschine/DSC_0106.webp",
-      "assets/inhalt/versuche/01_Elektrostatik/02_Wimshurst-Maschine/IMG_20261008_140717.webp"
+      "assets/inhalt/versuche/063_Elektrostatik/02_Wimshurst-Maschine/DSC_0106.webp",
+      "assets/inhalt/versuche/063_Elektrostatik/02_Wimshurst-Maschine/IMG_20261008_140717.webp"
      ],
      "dokumente": [],
-     "vorschau": "assets/inhalt/versuche/01_Elektrostatik/02_Wimshurst-Maschine/vorschau.webp"
+     "vorschau": "assets/inhalt/versuche/063_Elektrostatik/02_Wimshurst-Maschine/vorschau.webp"
     },
     {
      "titel": "Influenz",
      "bilder": [
-      "assets/inhalt/versuche/01_Elektrostatik/03_Influenz/IMG_20261019_161516.webp"
+      "assets/inhalt/versuche/063_Elektrostatik/03_Influenz/IMG_20261019_161516.webp"
      ],
      "dokumente": [],
-     "vorschau": "assets/inhalt/versuche/01_Elektrostatik/03_Influenz/vorschau.webp"
+     "vorschau": "assets/inhalt/versuche/063_Elektrostatik/03_Influenz/vorschau.webp"
     },
     {
      "titel": "Ladungsmessung",
      "bilder": [
-      "assets/inhalt/versuche/01_Elektrostatik/04_Ladungsmessung/IMG_20261020_072423.webp",
-      "assets/inhalt/versuche/01_Elektrostatik/04_Ladungsmessung/IMG_20261125_161916.webp"
+      "assets/inhalt/versuche/063_Elektrostatik/04_Ladungsmessung/IMG_20261020_072423.webp",
+      "assets/inhalt/versuche/063_Elektrostatik/04_Ladungsmessung/IMG_20261125_161916.webp"
      ],
      "dokumente": [
       {
        "titel": "Theorieblatt zur Ladungsmessung",
-       "pfad": "assets/inhalt/versuche/01_Elektrostatik/04_Ladungsmessung/01_Theorieblatt-zur-Ladungsmessung.pdf",
+       "pfad": "assets/inhalt/versuche/063_Elektrostatik/04_Ladungsmessung/01_Theorieblatt-zur-Ladungsmessung.pdf",
        "art": "pdf"
       }
      ],
-     "vorschau": "assets/inhalt/versuche/01_Elektrostatik/04_Ladungsmessung/vorschau.webp"
+     "vorschau": "assets/inhalt/versuche/063_Elektrostatik/04_Ladungsmessung/vorschau.webp"
     },
     {
      "titel": "Potenzialsonde",
      "bilder": [
-      "assets/inhalt/versuche/01_Elektrostatik/05_Potenzialsonde/20191203_134711.webp"
+      "assets/inhalt/versuche/063_Elektrostatik/05_Potenzialsonde/20191203_134711.webp"
      ],
      "dokumente": [],
-     "vorschau": "assets/inhalt/versuche/01_Elektrostatik/05_Potenzialsonde/vorschau.webp"
+     "vorschau": "assets/inhalt/versuche/063_Elektrostatik/05_Potenzialsonde/vorschau.webp"
     },
     {
      "titel": "Coulomb-Kraft",
      "bilder": [
-      "assets/inhalt/versuche/01_Elektrostatik/06_Coulomb-Kraft/IMG_20261125_163507.webp",
-      "assets/inhalt/versuche/01_Elektrostatik/06_Coulomb-Kraft/IMG_20261125_163512.webp"
+      "assets/inhalt/versuche/063_Elektrostatik/06_Coulomb-Kraft/IMG_20261125_163507.webp",
+      "assets/inhalt/versuche/063_Elektrostatik/06_Coulomb-Kraft/IMG_20261125_163512.webp"
      ],
      "dokumente": [
       {
        "titel": "Messung",
-       "pfad": "assets/inhalt/versuche/01_Elektrostatik/06_Coulomb-Kraft/03_Messung.pdf",
+       "pfad": "assets/inhalt/versuche/063_Elektrostatik/06_Coulomb-Kraft/03_Messung.pdf",
        "art": "pdf"
       },
       {
        "titel": "Versuchsanleitung",
-       "pfad": "assets/inhalt/versuche/01_Elektrostatik/06_Coulomb-Kraft/Versuchsanleitung.pdf",
+       "pfad": "assets/inhalt/versuche/063_Elektrostatik/06_Coulomb-Kraft/Versuchsanleitung.pdf",
        "art": "pdf"
       }
      ],
-     "vorschau": "assets/inhalt/versuche/01_Elektrostatik/06_Coulomb-Kraft/vorschau.webp"
+     "vorschau": "assets/inhalt/versuche/063_Elektrostatik/06_Coulomb-Kraft/vorschau.webp"
+    }
+   ]
+  },
+  {
+   "titel": "Kondensatoren",
+   "eintraege": [
+    {
+     "titel": "Kapazität eines Kondensators",
+     "bilder": [
+      "assets/inhalt/versuche/064_Kondensatoren/01_Kapazitaet-eines-Kondensators/DSC_0553.webp",
+      "assets/inhalt/versuche/064_Kondensatoren/01_Kapazitaet-eines-Kondensators/IMG_20261020_072423.webp"
+     ],
+     "dokumente": [],
+     "vorschau": "assets/inhalt/versuche/064_Kondensatoren/01_Kapazitaet-eines-Kondensators/vorschau.webp"
+    },
+    {
+     "titel": "Elektrofeldmeter",
+     "bilder": [
+      "assets/inhalt/versuche/064_Kondensatoren/02_Elektrofeldmeter/Bild0.webp",
+      "assets/inhalt/versuche/064_Kondensatoren/02_Elektrofeldmeter/Bild1.webp",
+      "assets/inhalt/versuche/064_Kondensatoren/02_Elektrofeldmeter/Bild2.webp",
+      "assets/inhalt/versuche/064_Kondensatoren/02_Elektrofeldmeter/Bild3.webp",
+      "assets/inhalt/versuche/064_Kondensatoren/02_Elektrofeldmeter/Bild4.webp",
+      "assets/inhalt/versuche/064_Kondensatoren/02_Elektrofeldmeter/Bild5.webp"
+     ],
+     "dokumente": [
+      {
+       "titel": "524080d",
+       "pfad": "assets/inhalt/versuche/064_Kondensatoren/02_Elektrofeldmeter/524080d.pdf",
+       "art": "pdf"
+      },
+      {
+       "titel": "V01 Messung des Potentials im Plattenkondensator-P3133 d",
+       "pfad": "assets/inhalt/versuche/064_Kondensatoren/02_Elektrofeldmeter/V01_Messung-des-Potentials-im-Plattenkondensator-P3133_d.pdf",
+       "art": "pdf"
+      },
+      {
+       "titel": "V02 Messung des Potentials um eine geladene Kugel",
+       "pfad": "assets/inhalt/versuche/064_Kondensatoren/02_Elektrofeldmeter/V02_Messung-des-Potentials-um-eine-geladene-Kugel.pdf",
+       "art": "pdf"
+      },
+      {
+       "titel": "V03 Messung der Feldstärke in einem Plattenkondensator-P3174 d",
+       "pfad": "assets/inhalt/versuche/064_Kondensatoren/02_Elektrofeldmeter/V03_Messung_der_Feldstaerke_in-einem-Plattenkondensator-P3174_d.pdf",
+       "art": "pdf"
+      },
+      {
+       "titel": "V04 Messung der Feldstärke in einem Plattenkondensator in Abhängigkeit vom Dielektrikum-P3175 d",
+       "pfad": "assets/inhalt/versuche/064_Kondensatoren/02_Elektrofeldmeter/V04_Messung-der-Feldstaerke-in-einem-Plattenkondensator-in-Abhaengigkeit-vom-Dielektrikum-P3175_d.pdf",
+       "art": "pdf"
+      },
+      {
+       "titel": "V05 Messung der Feldstärke einer geladenen Kugel vor einer leitenden Platte-P3176 d",
+       "pfad": "assets/inhalt/versuche/064_Kondensatoren/02_Elektrofeldmeter/V05_Messung-der-Feldstaerke-einer-geladenen-Kugel-vor-einer-leitenden-Platte-P3176_d.pdf",
+       "art": "pdf"
+      }
+     ],
+     "vorschau": "assets/inhalt/versuche/064_Kondensatoren/02_Elektrofeldmeter/vorschau.webp"
+    },
+    {
+     "titel": "Bestimmung von Epsilon-0",
+     "bilder": [],
+     "dokumente": []
+    },
+    {
+     "titel": "Kondensatortypen",
+     "bilder": [
+      "assets/inhalt/versuche/064_Kondensatoren/04_Kondensatortypen/IMG_20261124_085940.webp"
+     ],
+     "dokumente": [],
+     "vorschau": "assets/inhalt/versuche/064_Kondensatoren/04_Kondensatortypen/vorschau.webp"
+    },
+    {
+     "titel": "Ladevorgang im Kondensator",
+     "bilder": [],
+     "dokumente": []
+    }
+   ]
+  },
+  {
+   "titel": "Teilchen in elektrischen Feldern",
+   "eintraege": [
+    {
+     "titel": "Elektronenstrahlröhre",
+     "bilder": [
+      "assets/inhalt/versuche/066_Teilchen-in-elektrischen-Feldern/01_Elektronenstrahlroehre/IMG_20241218_161800.webp",
+      "assets/inhalt/versuche/066_Teilchen-in-elektrischen-Feldern/01_Elektronenstrahlroehre/IMG_20241219_074831.webp",
+      "assets/inhalt/versuche/066_Teilchen-in-elektrischen-Feldern/01_Elektronenstrahlroehre/IMG_20261125_100350.webp",
+      "assets/inhalt/versuche/066_Teilchen-in-elektrischen-Feldern/01_Elektronenstrahlroehre/IMG_5526.webp",
+      "assets/inhalt/versuche/066_Teilchen-in-elektrischen-Feldern/01_Elektronenstrahlroehre/IMG_5528.webp"
+     ],
+     "dokumente": [
+      {
+       "titel": "Gebrauchsanleitung-1000902",
+       "pfad": "assets/inhalt/versuche/066_Teilchen-in-elektrischen-Feldern/01_Elektronenstrahlroehre/Gebrauchsanleitung-1000902.pdf",
+       "art": "pdf"
+      },
+      {
+       "titel": "Heizspannung-Gleichspannung-6V",
+       "pfad": "assets/inhalt/versuche/066_Teilchen-in-elektrischen-Feldern/01_Elektronenstrahlroehre/Heizspannung-Gleichspannung-6V.txt",
+       "art": "text"
+      }
+     ],
+     "vorschau": "assets/inhalt/versuche/066_Teilchen-in-elektrischen-Feldern/01_Elektronenstrahlroehre/vorschau.webp"
+    },
+    {
+     "titel": "Millikan-Versuch",
+     "bilder": [],
+     "dokumente": [
+      {
+       "titel": "Millikan-Leybold",
+       "pfad": "assets/inhalt/versuche/066_Teilchen-in-elektrischen-Feldern/02_Millikan-Versuch/Millikan-Leybold.pdf",
+       "art": "pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titel": "Lorentzkraft und Magnetfelder",
+   "eintraege": [
+    {
+     "titel": "Permanentmagnete",
+     "bilder": [
+      "assets/inhalt/versuche/071_Lorentzkraft-und-Magnetfelder/01_Permanentmagnete/20191219_093046.webp",
+      "assets/inhalt/versuche/071_Lorentzkraft-und-Magnetfelder/01_Permanentmagnete/20200113_121453.webp",
+      "assets/inhalt/versuche/071_Lorentzkraft-und-Magnetfelder/01_Permanentmagnete/20200113_121455.webp",
+      "assets/inhalt/versuche/071_Lorentzkraft-und-Magnetfelder/01_Permanentmagnete/20200113_121502.webp",
+      "assets/inhalt/versuche/071_Lorentzkraft-und-Magnetfelder/01_Permanentmagnete/DSC_0107.webp",
+      "assets/inhalt/versuche/071_Lorentzkraft-und-Magnetfelder/01_Permanentmagnete/DSC_0119.webp"
+     ],
+     "dokumente": [
+      {
+       "titel": "Bilder",
+       "pfad": "assets/inhalt/versuche/071_Lorentzkraft-und-Magnetfelder/01_Permanentmagnete/Bilder.pdf",
+       "art": "pdf"
+      }
+     ],
+     "vorschau": "assets/inhalt/versuche/071_Lorentzkraft-und-Magnetfelder/01_Permanentmagnete/vorschau.webp"
+    },
+    {
+     "titel": "Lorentz-Kraft",
+     "bilder": [
+      "assets/inhalt/versuche/071_Lorentzkraft-und-Magnetfelder/02_Lorentz-Kraft/04.webp",
+      "assets/inhalt/versuche/071_Lorentzkraft-und-Magnetfelder/02_Lorentz-Kraft/05.webp",
+      "assets/inhalt/versuche/071_Lorentzkraft-und-Magnetfelder/02_Lorentz-Kraft/06.webp",
+      "assets/inhalt/versuche/071_Lorentzkraft-und-Magnetfelder/02_Lorentz-Kraft/07.webp",
+      "assets/inhalt/versuche/071_Lorentzkraft-und-Magnetfelder/02_Lorentz-Kraft/IMG_20260112_155308.webp",
+      "assets/inhalt/versuche/071_Lorentzkraft-und-Magnetfelder/02_Lorentz-Kraft/IMG_20260121_114438.webp"
+     ],
+     "dokumente": [],
+     "vorschau": "assets/inhalt/versuche/071_Lorentzkraft-und-Magnetfelder/02_Lorentz-Kraft/vorschau.webp"
+    },
+    {
+     "titel": "Oersted-Versuch",
+     "bilder": [
+      "assets/inhalt/versuche/071_Lorentzkraft-und-Magnetfelder/03_Oersted-Versuch/IMG_20250123_091636.webp"
+     ],
+     "dokumente": [],
+     "vorschau": "assets/inhalt/versuche/071_Lorentzkraft-und-Magnetfelder/03_Oersted-Versuch/vorschau.webp"
+    },
+    {
+     "titel": "Felder von Leitern",
+     "bilder": [
+      "assets/inhalt/versuche/071_Lorentzkraft-und-Magnetfelder/04_Felder-von-Leitern/IMG_3057.webp",
+      "assets/inhalt/versuche/071_Lorentzkraft-und-Magnetfelder/04_Felder-von-Leitern/IMG_3058.webp",
+      "assets/inhalt/versuche/071_Lorentzkraft-und-Magnetfelder/04_Felder-von-Leitern/IMG_3059.webp",
+      "assets/inhalt/versuche/071_Lorentzkraft-und-Magnetfelder/04_Felder-von-Leitern/IMG_3060.webp",
+      "assets/inhalt/versuche/071_Lorentzkraft-und-Magnetfelder/04_Felder-von-Leitern/IMG_3062.webp",
+      "assets/inhalt/versuche/071_Lorentzkraft-und-Magnetfelder/04_Felder-von-Leitern/IMG_3064.webp"
+     ],
+     "dokumente": [],
+     "vorschau": "assets/inhalt/versuche/071_Lorentzkraft-und-Magnetfelder/04_Felder-von-Leitern/vorschau.webp"
+    },
+    {
+     "titel": "Feld einer langgezogenen Spule",
+     "bilder": [
+      "assets/inhalt/versuche/071_Lorentzkraft-und-Magnetfelder/05_Feld-einer-langgezogenen-Spule/IMG_20250129_155614.webp",
+      "assets/inhalt/versuche/071_Lorentzkraft-und-Magnetfelder/05_Feld-einer-langgezogenen-Spule/IMG_20250129_155619.webp"
+     ],
+     "dokumente": [],
+     "vorschau": "assets/inhalt/versuche/071_Lorentzkraft-und-Magnetfelder/05_Feld-einer-langgezogenen-Spule/vorschau.webp"
+    }
+   ]
+  },
+  {
+   "titel": "Teilchen in elektromagnetischen Feldern",
+   "eintraege": [
+    {
+     "titel": "EM-Bestimmung",
+     "bilder": [
+      "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/01_EM-Bestimmung/1587.webp",
+      "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/01_EM-Bestimmung/1589.webp",
+      "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/01_EM-Bestimmung/DSC_0175.webp",
+      "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/01_EM-Bestimmung/IMG_20250129_102706.webp",
+      "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/01_EM-Bestimmung/IMG_20250129_103044.webp",
+      "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/01_EM-Bestimmung/IMG_20250129_103056.webp",
+      "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/01_EM-Bestimmung/IMG_20250129_103105.webp",
+      "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/01_EM-Bestimmung/IMG_20260122_171858.webp",
+      "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/01_EM-Bestimmung/IMG_20260122_171905.webp",
+      "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/01_EM-Bestimmung/IMG_20260122_171908.webp",
+      "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/01_EM-Bestimmung/IMG_20260122_171926.webp",
+      "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/01_EM-Bestimmung/IMG_20260122_171936.webp",
+      "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/01_EM-Bestimmung/IMG_20260122_171937.webp"
+     ],
+     "dokumente": [
+      {
+       "titel": "Kreisradius",
+       "pfad": "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/01_EM-Bestimmung/Kreisradius.txt",
+       "art": "text"
+      },
+      {
+       "titel": "Versuchsbeschreibung-Fadenstrahlrohr",
+       "pfad": "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/01_EM-Bestimmung/Versuchsbeschreibung-Fadenstrahlrohr.pdf",
+       "art": "pdf"
+      }
+     ],
+     "vorschau": "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/01_EM-Bestimmung/vorschau.webp"
+    },
+    {
+     "titel": "Hall-Sonde",
+     "bilder": [
+      "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/02_Hall-Sonde/IMG_20250127_143430.webp",
+      "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/02_Hall-Sonde/IMG_20250129_154002.webp",
+      "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/02_Hall-Sonde/IMG_20250213_130710.webp",
+      "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/02_Hall-Sonde/IMG_20250213_130723.webp",
+      "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/02_Hall-Sonde/IMG_20250213_130735.webp",
+      "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/02_Hall-Sonde/IMG_20250213_130737.webp",
+      "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/02_Hall-Sonde/IMG_20250213_130751.webp"
+     ],
+     "dokumente": [
+      {
+       "titel": "Leybold-Magnetfeldsensor",
+       "pfad": "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/02_Hall-Sonde/Leybold-Magnetfeldsensor.pdf",
+       "art": "pdf"
+      }
+     ],
+     "vorschau": "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/02_Hall-Sonde/vorschau.webp"
+    },
+    {
+     "titel": "Hall-Effekt",
+     "bilder": [
+      "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/03_Hall-Effekt/IMG_20250224_131301.webp",
+      "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/03_Hall-Effekt/IMG_20260212_174801.webp",
+      "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/03_Hall-Effekt/IMG_20260212_174804.webp"
+     ],
+     "dokumente": [
+      {
+       "titel": "58681de",
+       "pfad": "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/03_Hall-Effekt/58681de.pdf",
+       "art": "pdf"
+      },
+      {
+       "titel": "Hall-Effekt (Grundversuch) LEIFIphysik",
+       "pfad": "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/03_Hall-Effekt/Hall-Effekt_Grundversuch___LEIFIphysik.pdf",
+       "art": "pdf"
+      },
+      {
+       "titel": "Silberband-Hall-Sonde",
+       "pfad": "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/03_Hall-Effekt/Silberband-Hall-Sonde.txt",
+       "art": "text"
+      },
+      {
+       "titel": "p2530300 en",
+       "pfad": "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/03_Hall-Effekt/p2530300_en.pdf",
+       "art": "pdf"
+      },
+      {
+       "titel": "relative permeabilität",
+       "pfad": "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/03_Hall-Effekt/relative-permeabilitaet.txt",
+       "art": "text"
+      }
+     ],
+     "vorschau": "assets/inhalt/versuche/072_Teilchen-in-elektromagnetischen-Feldern/03_Hall-Effekt/vorschau.webp"
+    }
+   ]
+  },
+  {
+   "titel": "Quantenmechanik",
+   "eintraege": [
+    {
+     "titel": "Hallwachs",
+     "bilder": [
+      "assets/inhalt/versuche/111_Quantenmechanik/01_Hallwachs/IMG_20250109_180657.webp",
+      "assets/inhalt/versuche/111_Quantenmechanik/01_Hallwachs/IMG_20261202_172544.webp",
+      "assets/inhalt/versuche/111_Quantenmechanik/01_Hallwachs/IMG_20261202_172552.webp",
+      "assets/inhalt/versuche/111_Quantenmechanik/01_Hallwachs/IMG_20261202_172656.webp",
+      "assets/inhalt/versuche/111_Quantenmechanik/01_Hallwachs/IMG_20261202_172712.webp",
+      "assets/inhalt/versuche/111_Quantenmechanik/01_Hallwachs/IMG_20261202_172731.webp"
+     ],
+     "dokumente": [],
+     "vorschau": "assets/inhalt/versuche/111_Quantenmechanik/01_Hallwachs/vorschau.webp"
+    },
+    {
+     "titel": "Photoeffekt",
+     "bilder": [
+      "assets/inhalt/versuche/111_Quantenmechanik/02_Photoeffekt/IMG_20250120_085651.webp",
+      "assets/inhalt/versuche/111_Quantenmechanik/02_Photoeffekt/IMG_20250120_085741.webp",
+      "assets/inhalt/versuche/111_Quantenmechanik/02_Photoeffekt/IMG_20250120_085755.webp",
+      "assets/inhalt/versuche/111_Quantenmechanik/02_Photoeffekt/IMG_20250120_085804.webp",
+      "assets/inhalt/versuche/111_Quantenmechanik/02_Photoeffekt/IMG_20250120_090027.webp",
+      "assets/inhalt/versuche/111_Quantenmechanik/02_Photoeffekt/IMG_20250120_090030.webp",
+      "assets/inhalt/versuche/111_Quantenmechanik/02_Photoeffekt/IMG_20250120_090035.webp"
+     ],
+     "dokumente": [
+      {
+       "titel": "72-M-03 Bestimmung der Planckschen-Konstante h A4.1.2.2",
+       "pfad": "assets/inhalt/versuche/111_Quantenmechanik/02_Photoeffekt/72-M-03_Bestimmung-der-Planckschen-Konstante-h-A4.1.2.2.pdf",
+       "art": "pdf"
+      },
+      {
+       "titel": "72-M-04 Leybold-Photozelle zur h Bestimmung-558 77",
+       "pfad": "assets/inhalt/versuche/111_Quantenmechanik/02_Photoeffekt/72-M-04_Leybold-Photozelle-zur-h-Bestimmung-558_77.pdf",
+       "art": "pdf"
+      },
+      {
+       "titel": "Photokathode-Kalium-2.25eV",
+       "pfad": "assets/inhalt/versuche/111_Quantenmechanik/02_Photoeffekt/Photokathode-Kalium-2.25eV.txt",
+       "art": "text"
+      }
+     ],
+     "vorschau": "assets/inhalt/versuche/111_Quantenmechanik/02_Photoeffekt/vorschau.webp"
+    },
+    {
+     "titel": "Bestimmung der Planck-Konstanten mit LED",
+     "bilder": [
+      "assets/inhalt/versuche/111_Quantenmechanik/03_Bestimmung-der-Planck-Konstanten-mit-LED/IMG_20260205_143426.webp",
+      "assets/inhalt/versuche/111_Quantenmechanik/03_Bestimmung-der-Planck-Konstanten-mit-LED/Uebersicht.webp"
+     ],
+     "dokumente": [],
+     "vorschau": "assets/inhalt/versuche/111_Quantenmechanik/03_Bestimmung-der-Planck-Konstanten-mit-LED/vorschau.webp"
+    },
+    {
+     "titel": "Materiewellen",
+     "bilder": [
+      "assets/inhalt/versuche/111_Quantenmechanik/04_Materiewellen/IMG_20250117_120139.webp",
+      "assets/inhalt/versuche/111_Quantenmechanik/04_Materiewellen/IMG_20250123_142408.webp",
+      "assets/inhalt/versuche/111_Quantenmechanik/04_Materiewellen/IMG_20250123_142416.webp",
+      "assets/inhalt/versuche/111_Quantenmechanik/04_Materiewellen/IMG_20250123_142439.webp",
+      "assets/inhalt/versuche/111_Quantenmechanik/04_Materiewellen/IMG_20250123_142502.webp"
+     ],
+     "dokumente": [
+      {
+       "titel": "72-M-01 Elektronenbeugungsröhre-555 17",
+       "pfad": "assets/inhalt/versuche/111_Quantenmechanik/04_Materiewellen/72-M-01_Elektronenbeugungsroehre-555_17.pdf",
+       "art": "pdf"
+      },
+      {
+       "titel": "72-M-1 Leybold-Heraeus Elektronenbeugungsröhre-55517",
+       "pfad": "assets/inhalt/versuche/111_Quantenmechanik/04_Materiewellen/72-M-1_Leybold-Heraeus_Elektronenbeugungsroehre-55517.pdf",
+       "art": "pdf"
+      },
+      {
+       "titel": "Elektronenbeugungsroehre",
+       "pfad": "assets/inhalt/versuche/111_Quantenmechanik/04_Materiewellen/Elektronenbeugungsroehre.pdf",
+       "art": "pdf"
+      },
+      {
+       "titel": "elektronenbeugungsroehre CERN",
+       "pfad": "assets/inhalt/versuche/111_Quantenmechanik/04_Materiewellen/elektronenbeugungsroehre_CERN.pdf",
+       "art": "pdf"
+      }
+     ],
+     "vorschau": "assets/inhalt/versuche/111_Quantenmechanik/04_Materiewellen/vorschau.webp"
+    },
+    {
+     "titel": "Paarerzeugung",
+     "bilder": [
+      "assets/inhalt/versuche/111_Quantenmechanik/05_Paarerzeugung/IMG_20250117_104138.webp"
+     ],
+     "dokumente": [
+      {
+       "titel": "72-M-08 Neva-Kernstrahlungsmessgerät-7140-177",
+       "pfad": "assets/inhalt/versuche/111_Quantenmechanik/05_Paarerzeugung/72-M-08_Neva-Kernstrahlungsmessgeraet-7140-177.pdf",
+       "art": "pdf"
+      },
+      {
+       "titel": "72-M-08 Neva-Nebelkammer-7121-371",
+       "pfad": "assets/inhalt/versuche/111_Quantenmechanik/05_Paarerzeugung/72-M-08_Neva-Nebelkammer-7121-371.pdf",
+       "art": "pdf"
+      }
+     ],
+     "vorschau": "assets/inhalt/versuche/111_Quantenmechanik/05_Paarerzeugung/vorschau.webp"
+    },
+    {
+     "titel": "Emissionsspektren",
+     "bilder": [
+      "assets/inhalt/versuche/111_Quantenmechanik/06_Emissionsspektren/Aufbau.webp",
+      "assets/inhalt/versuche/111_Quantenmechanik/06_Emissionsspektren/Bild1.webp",
+      "assets/inhalt/versuche/111_Quantenmechanik/06_Emissionsspektren/IMG_20250207_102520.webp",
+      "assets/inhalt/versuche/111_Quantenmechanik/06_Emissionsspektren/IMG_20250207_110918.webp",
+      "assets/inhalt/versuche/111_Quantenmechanik/06_Emissionsspektren/IMG_20260122_181909.webp",
+      "assets/inhalt/versuche/111_Quantenmechanik/06_Emissionsspektren/Spektrum-3.webp",
+      "assets/inhalt/versuche/111_Quantenmechanik/06_Emissionsspektren/Spektrum-4.webp"
+     ],
+     "dokumente": [
+      {
+       "titel": "Hochspannung",
+       "pfad": "assets/inhalt/versuche/111_Quantenmechanik/06_Emissionsspektren/Hochspannung.pdf",
+       "art": "pdf"
+      },
+      {
+       "titel": "Werte",
+       "pfad": "assets/inhalt/versuche/111_Quantenmechanik/06_Emissionsspektren/Werte.txt",
+       "art": "text"
+      }
+     ],
+     "vorschau": "assets/inhalt/versuche/111_Quantenmechanik/06_Emissionsspektren/vorschau.webp"
+    },
+    {
+     "titel": "Franck-Hertz-Versuch",
+     "bilder": [
+      "assets/inhalt/versuche/111_Quantenmechanik/07_Franck-Hertz-Versuch/IMG_20250213_171649.webp",
+      "assets/inhalt/versuche/111_Quantenmechanik/07_Franck-Hertz-Versuch/IMG_20250213_171657.webp"
+     ],
+     "dokumente": [
+      {
+       "titel": "p6243 d",
+       "pfad": "assets/inhalt/versuche/111_Quantenmechanik/07_Franck-Hertz-Versuch/p6243_d.pdf",
+       "art": "pdf"
+      }
+     ],
+     "vorschau": "assets/inhalt/versuche/111_Quantenmechanik/07_Franck-Hertz-Versuch/vorschau.webp"
     }
    ]
   }
@@ -84,7 +521,7 @@
      "dokumente": [
       {
        "titel": "524080d",
-       "pfad": "assets/inhalt/geraete/01_Elektrostatik/01_Elektrofeldmeter/524080d.pdf",
+       "pfad": "assets/inhalt/geraete/063_Elektrostatik/01_Elektrofeldmeter/524080d.pdf",
        "art": "pdf"
       }
      ]

@@ -1,0 +1,6 @@
+1 10 mbar Entladung als Lichtstreifen
+2 5 mbar Entladung als Lichtband
+3 1 mbar Entladung als Geisslerlicht
+4 0,5 mbar Entladung als geschichtetes Licht
+5 0,1 mbar Entladung als Tesla-Licht
+6 0,01 mbar Kathodenstrahlen
